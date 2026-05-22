@@ -13,6 +13,7 @@ Wolves also function as physical companions when idle — a collared miner wolf 
 - [Expeditions](Expeditions) — how the simulation works, zones, events, and loot
 - [Roles](Roles) — Mining, Hunting, and Woodcutting in detail
 - [Biomes](Biomes) — how your bed's biome affects what wolves find
+- [Expected Yields](Expected-Yields) — simulated loot charts by role, tier, biome, and enchantment
 
 ---
 
