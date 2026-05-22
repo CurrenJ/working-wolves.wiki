@@ -1,1 +1,1 @@
-Welcome to the working-wolves wiki!
+See the [Home](Home) page.
