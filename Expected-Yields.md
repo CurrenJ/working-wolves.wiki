@@ -179,49 +179,49 @@ Mean yield per item across all biomes. Cave and mountain biomes provide the stro
 ### Tier 3 by Biome
 
 <details>
-<summary>Forest</summary>
+<summary>Forest (Oak, Birch)</summary>
 
 ![Woodcutter Tier 3 — Forest](balance_charts/woodcutter_tier3_forest.png)
 
 </details>
 
 <details>
-<summary>Taiga</summary>
+<summary>Taiga (Spruce)</summary>
 
 ![Woodcutter Tier 3 — Taiga](balance_charts/woodcutter_tier3_taiga.png)
 
 </details>
 
 <details>
-<summary>Jungle</summary>
+<summary>Jungle (Jungle Wood, Bamboo)</summary>
 
 ![Woodcutter Tier 3 — Jungle](balance_charts/woodcutter_tier3_jungle.png)
 
 </details>
 
 <details>
-<summary>Dark Forest</summary>
+<summary>Dark Forest (Dark Oak)</summary>
 
 ![Woodcutter Tier 3 — Dark Forest](balance_charts/woodcutter_tier3_dark_forest.png)
 
 </details>
 
 <details>
-<summary>Savanna</summary>
+<summary>Savanna (Acacia)</summary>
 
 ![Woodcutter Tier 3 — Savanna](balance_charts/woodcutter_tier3_savanna.png)
 
 </details>
 
 <details>
-<summary>Cherry Grove</summary>
+<summary>Cherry Grove (Cherry)</summary>
 
 ![Woodcutter Tier 3 — Cherry](balance_charts/woodcutter_tier3_cherry.png)
 
 </details>
 
 <details>
-<summary>Mangrove Swamp</summary>
+<summary>Mangrove Swamp (Mangrove)</summary>
 
 ![Woodcutter Tier 3 — Mangrove](balance_charts/woodcutter_tier3_mangrove.png)
 
